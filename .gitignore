@@ -34,6 +34,7 @@
 # Compiler Folder
 mingw64/
 build/
+w64devkit/
 
 # IDE Folders
 .idea/
