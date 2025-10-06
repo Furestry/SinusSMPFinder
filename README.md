@@ -17,5 +17,5 @@ Screenshare инструмент для Minecraft
 
 # Сборка с помощью mingw64:
 ## Сам exe и его сборка предусмотрены под Windows. Под Linux не факт что соберется или запустится.
-- Установить [mingw64](https://www.mingw-w64.org/downloads/).
+- Установить [mingw64](https://www.mingw-w64.org/downloads/#w64devkit).
 - Запустить `build.bat`.
