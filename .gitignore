@@ -42,3 +42,7 @@ w64devkit/
 
 # Pattern String
 sstool/patterns.inc
+
+# VisualStudio
+*.vcxproj.user
+*.vcxproj.filters
