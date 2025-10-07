@@ -26,6 +26,7 @@
 
 #include <string_view>
 #include <array>
+#include <string>
 
 namespace mlcg {
     constexpr uint32_t modulus() {
@@ -89,15 +90,14 @@ struct EncryptedString {
         }
     }
 
-    // Убрали constexpr, оставили thread_local
-    std::string_view decrypt() const {
-        static thread_local std::array<char, N> buffer;
+    std::string decrypt() const {
+        std::array<char, N> buffer;
         auto stream = seed;
         for (size_t i = 0; i < N; ++i) {
             buffer[i] = encrypted_data[i] ^ stream;
             stream = mlcg::prng(stream);
         }
-        return std::string_view(buffer.data(), N-1);
+        return std::string(buffer.data(), N-1);
     }
 };
 
